@@ -1,25 +1,25 @@
 
 Langkah-langkahnya sebagai berikut:
 
-Komponen yang kita buat ini digunakan sebagai halaman utama aplikasi, untuk membuatnya masuk ke folder project
+1. Komponen yang kita buat ini digunakan sebagai halaman utama aplikasi, untuk membuatnya masuk ke folder project
 
-Membuat bagian Front End Angular, dengan mengetikkan di CMD.
+2. Membuat bagian Front End Angular, dengan mengetikkan di CMD.
 
-Membuat database
+3. Membuat database
 
-Menambahkan material di CMD dengan mengetikkan code ng add @angular/material.module.t Mengetikkan code di Sublime / Notepad++
+4. Menambahkan material di CMD dengan mengetikkan code ng add @angular/material.module.t Mengetikkan code di Sublime / Notepad++
 
 Jangan lupa untuk menambahkan form module ke dalam app.module.ts supaya bisa memproses inputan pada form. app.module.ts
 
 
-4.Mengatur Routing
+5.Mengatur Routing
 
 Untuk memudahkan navigasi antar halaman maka kita perlu untuk mengatur routingnya. Buka app-routing.module.ts kemudian import LoginComponent,lalu tambahkan objek route di dalam Routes sehingga menjadi seperti ini. 
 
 ![Screenshot_20200729-140030_WhatsApp](https://user-images.githubusercontent.com/62325222/88767693-3444fe80-d1a4-11ea-815a-f99452d83831.jpg)
 
 
-5.Membuat desain UI halaman utama
+6.Membuat desain UI halaman utama
 
 Pertama buka app.component.html.
 
@@ -32,11 +32,11 @@ Jangan lupa tambahkan css pada login.component.css dengan kode css berikut. Logi
 Kemudian kita lanjut mengatur tampilan halaman Daftar mobil
 
 
- 10. Jangan lupa tambahkan css pada home.component.css
+ 7. Jangan lupa tambahkan css pada home.component.css
 
 ![20200729_133817](https://user-images.githubusercontent.com/62325222/88766392-24c4b600-d1a2-11ea-98bb-8ba507e92845.jpg)
 
- 11. Menghapus.component.html
+ 8. Menghapus.component.html
 
 Setelah terbentuk filenya, buka tambah-data.component.html dan tambahkan kode berikut untuk mengatur tampilannya
 
